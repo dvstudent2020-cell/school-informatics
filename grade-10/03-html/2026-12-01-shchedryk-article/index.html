@@ -13,7 +13,7 @@
             
         body {
         font-family: Georgia, "Times New Roman", serif;
-        max-width: 860px;
+        max-width: 1200px;
         margin: 0 auto;
         padding: 24px;
         line-height: 1.6;
@@ -22,11 +22,7 @@
         }
 
         header {
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        gap: 24px;
-        flex-wrap: wrap; 
+            text-align: center;
         }
 
         .music-player, .toc {
@@ -37,6 +33,7 @@
         }
         .music-player { margin: 0; }
         .music-player figcaption { font-size: 14px; margin-bottom: 8px; }
+        .music-player audio {width: 100%;}
 
         .toc-list {
             list-style: none;
@@ -60,6 +57,27 @@
         .toc-link.active::before {
             content: "→ "
         }
+        .page-layout {
+            display: grid;
+            grid-template-columns: 280px 1fr;
+            gap: 32px;
+        }
+        .sidebar {
+            position: sticky;
+            top: max(24px, calc(50vh - 250px));
+            align-self: start;
+        }
+        article a, footer a {
+            padding: 0px;
+            border-radius: 8px;
+            color: #0f766e;
+            text-underline-offset: 3px;
+        }
+        article a:hover, footer a:hover {
+            background: #e2e8f0;
+            text-decoration: none;
+        }
+        .toc h2 {margin-top: 0;}
         h1 { color: #1e3a8a; }
         h2 {
         color: #0f766e;
@@ -82,6 +100,14 @@
         margin-top: 48px;
         padding-top: 16px;
         }
+            @media (max-width: 800px) {
+            .page-layout {
+            grid-template-columns: 1fr;
+            }
+            .sidebar {
+                position: static;
+            }
+        }
 
     </style>
 </head>
@@ -90,7 +116,7 @@
     <header> <h1>Щедрик: від щедрівки до «Carol of the Bells»</h1></header>
    
     <div class="page-layout">
-        <aside>
+        <aside class="sidebar">
             <figure class="music-player">
                 <figcaption>🎵 Щедрик — інструментальна версія</figcaption>
                 <audio id="bg-music" controls loop src="https://upload.wikimedia.org/wikipedia/commons/transcoded/b/bd/Shchedryk_%28Carol_of_the_Bells%29_-_Instrumental.ogg/Shchedryk_%28Carol_of_the_Bells%29_-_Instrumental.ogg.mp3"></audio>
@@ -160,18 +186,21 @@
                 </section>
                 <section id="sources">
                     <h2>Джерела</h2>
-                    <a href="https://uk.wikipedia.org/wiki/%D0%A9%D0%B5%D0%B4%D1%80%D0%B8%D0%BA_(%D0%9B%D0%B5%D0%BE%D0%BD%D1%82%D0%BE%D0%B2%D0%B8%D1%87)">Посилання на статтю «Щедрик»</a>
+                    <ul>
+                        <li><a target="_blank" rel="noopener noreferrer" href="https://uk.wikipedia.org/wiki/%D0%A9%D0%B5%D0%B4%D1%80%D0%B8%D0%BA_(%D0%9B%D0%B5%D0%BE%D0%BD%D1%82%D0%BE%D0%B2%D0%B8%D1%87)">«Щедрик» (Леонтович) — Вікіпедія</a></li>
+                        <li><a target="_blank" rel="noopener noreferrer" href="https://upload.wikimedia.org/wikipedia/commons/transcoded/b/bd/Shchedryk_%28Carol_of_the_Bells%29_-_Instrumental.ogg/Shchedryk_%28Carol_of_the_Bells%29_-_Instrumental.ogg.mp3">«Щедрик», інструментальна версія — Wikimedia Commons</a></li>
+                    </ul>
                 </section>
             </article>
         </main>
     </div>
 
     <footer>
-        Даніїл Вакар проект HTML5
+        <p>© 2026 Даніїл Вакар</p>
+        <p>Інформатика, 10 клас · Практична робота з HTML5</p>
+        <p>Код сторінки — на <a target="_blank" rel="noopener noreferrer" href="https://github.com/dvstudent2020-cell/school-informatics">GitHub</a></p>
+        <p><a href="#">↑ Нагору</a></p>
     </footer>
 
-    <script>
-
-    </script>
 </body>
 </html>
