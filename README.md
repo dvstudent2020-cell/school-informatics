@@ -32,9 +32,9 @@
 
 | | Тема | Інструменти | Прогрес |
 |:-:|---|---|:-:|
-| 🗄️ | [**Бази даних**](grade-10/01-databases) | dat.A · SQLite · SQL | ![](https://img.shields.io/badge/4%2F4-done-0f766e?style=flat-square) |
-| 🎧 | [**Обробка звуку**](grade-10/02-audio) | Audacity 4 | ![](https://img.shields.io/badge/1%2F1-done-0f766e?style=flat-square) |
-| 🌐 | [**HTML**](grade-10/03-html) | VS Code · Septertech | ![](https://img.shields.io/badge/0%2F1-in_progress-f59e0b?style=flat-square) |
+| 🗄️ | **Бази даних** | dat.A · SQLite · SQL | ![](https://img.shields.io/badge/4%2F4-done-0f766e?style=flat-square) |
+| 🎧 | **Обробка звуку** | Audacity 4 | ![](https://img.shields.io/badge/1%2F1-done-0f766e?style=flat-square) |
+| 🌐 | [**HTML**](grade-10/03-html) | VS Code · Septertech | ![](https://img.shields.io/badge/2%2F2-done-0f766e?style=flat-square) |
 
 <details>
 <summary><b>🗄️ Бази даних — що зроблено</b></summary>
@@ -96,7 +96,8 @@ erDiagram
 <summary><b>🌐 HTML — що зроблено</b></summary>
 <br>
 
-- [ ] Поняття про мову розмітки гіпертекстового документа
+- [x] Поняття про мову розмітки: відтворення слайда 23 — [`slide-23.html`](grade-10/03-html/2026-12-01-shchedryk-article/slide-23.html)
+- [x] Власний проєкт: стаття [«Щедрик»](grade-10/03-html/2026-12-01-shchedryk-article/index.html) — семантичні теги HTML5, CSS Grid, адаптив під телефон, плеєр `<audio>`, підсвітка змісту на JavaScript
 
 </details>
 
