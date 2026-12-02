@@ -10,66 +10,138 @@
 
     <style>
 
+        body {
+    font-family: Georgia, "Times New Roman", serif;
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 24px;
+    line-height: 1.6;
+    color: #1e293b;
+    background: #f8fafc;
+    }
+
+    header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+    flex-wrap: wrap; 
+    }
+
+    .music-player {
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 12px;
+    padding: 12px 16px;
+    }
+    .music-player { margin: 0; }
+    .music-player figcaption { font-size: 14px; margin-bottom: 8px; }
+
+    h1 { color: #1e3a8a; }
+    h2 {
+    color: #0f766e;
+    border-bottom: 2px solid #e2e8f0;
+    padding-bottom: 4px;
+    margin-top: 40px;
+    }
+
+    iframe {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    border-radius: 12px;
+    }
+
+    footer {
+    text-align: center;
+    color: #64748b;
+    border-top: 1px solid #e2e8f0;
+    margin-top: 48px;
+    padding-top: 16px;
+    }
 
     </style>
 </head>
 <body>
-    <header> <h1>Щедрик: від щедрівки до «Carol of the Bells»</h1></header>
 
-    <main>
-        <article>
-            <section id="intro"> 
-                <p>«<i>Щедрик</i>» — українська народна щедрівка в обробці композитора <b>Миколи Леонтовича</b>.</p> 
-                <p>Світ знає її як «<i>Carol of the Bells</i>» — одну з найвідоміших святкових мелодій, яка звучить у фільмах, рекламі й на концертах по всьому світу.</p>
-            </section>
-            <section id="folk-song">
-                <h2>Народна щедрівка</h2>
-                <p>Щедрівки співали на <u>Щедрий вечір</u>, напередодні <i>Нового року</i>.</p>
-                <p>У «Щедрику» ластівка прилітає до господаря й обіцяє йому багатий рік: овечки покотилися, ягнички народилися.</p>
-                <p><b>Ластівка тут невипадкова</b>: колись наші предки зустрічали Новий рік навесні, <u>коли повертаються птахи</u>.</p>
-            </section>
-            <section id="leontovych">
-                <h2>Микола Леонтович</h2>
-                <p><b>Микола Леонтович</b> (<i>1877–1921</i>) — композитор, хоровий диригент і вчитель музики з Поділля.</p>
-                <p>Над обробкою «<b>Щедрика</b>» він працював багато років і створив кілька редакцій. Остаточну завершив у 1919 році.</p>
-                <p>Головна знахідка — мотив із <u>чотирьох нот</u>, який повторюється весь час і звучить як <i>дзвіночки</i>.</p>
-            </section>
-            <section id="world-tour">
-                <h2>Шлях до світу</h2>
-                <p>У <b>1919 році</b> Українська республіканська капела під керівництвом <b>Олександра Кошиця</b> вирушила в гастролі <i>Європою</i>.</p>
-                <p>Це була культурна дипломатія: показати світові, що існує український народ зі своєю культурою.</p>
-                <p><b>5 жовтня 1922 року</b> капела виконала «<i>Щедрика</i>» в Карнеґі-холі в Нью-Йорку.</p>
-            </section>
-            <section id="carol-of-the-bells">
-                <h2>«Carol of the Bells»</h2>
-                <p>У <b>1936 році</b> американський композитор українського походження Пітер Вільговський написав до мелодії англійський текст про дзвони.</p>
-                <p>Так з'явилася «<b>Carol of the Bells</b>», яку сьогодні можна почути, наприклад, у фільмі «<b>Сам удома</b>».</p>
-                <iframe width="560" height="315" src="https://www.youtube.com/embed/WfpDMnCgEG0?si=Loip_bCepS0Xwq0T" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-            </section>
-            <section id="timeline">
-                <h2>Хронологія</h2>
-                <ol>
-                    <li>1916 — перше виконання хором Київського університету</li>
-                    <li>1919 — остаточна редакція Леонтовича; початок турне капели Кошиця</li>
-                    <li>1921 — Леонтовича вбиває агент радянських спецслужб</li>
-                    <li>1922 — тріумф у Карнеґі-холі</li>
-                    <li>1936 — англійський текст Вільговського: «Carol of the Bells»</li>
-                </ol>
-            </section>
-            <section id="facts">
-                <h2>Цікаві факти</h2>
-                <ul>
-                    <li>Мелодія тримається на мотиві всього з чотирьох нот.</li>
-                    <li>Спочатку це була не різдвяна, а новорічна пісня.</li>
-                    <li>У 2022 році світ відзначав 100 років від виступу в Карнеґі-холі.</li>
+    <header> <h1>Щедрик: від щедрівки до «Carol of the Bells»</h1></header>
+   
+    <div class="page-layout">
+        <aside>
+            <figure class="music-player">
+                <figcaption>🎵 Щедрик — інструментальна версія</figcaption>
+                <audio id="bg-music" controls loop src="https://upload.wikimedia.org/wikipedia/commons/transcoded/b/bd/Shchedryk_%28Carol_of_the_Bells%29_-_Instrumental.ogg/Shchedryk_%28Carol_of_the_Bells%29_-_Instrumental.ogg.mp3"></audio>
+            </figure>
+            <nav class="toc">
+                <h2>Зміст</h2>
+                <ul class="toc-list">
+                    <li><a class="toc-link" href="#intro">Вступ</a></li>
+                    <li><a class="toc-link" href="#folk-song">Народна щедрівка</a></li>
+                    <li><a class="toc-link" href="#leontovych">Микола Леонтович</a></li>
+                    <li><a class="toc-link" href="#world-tour">Шлях до світу</a></li>
+                    <li><a class="toc-link" href="#carol-of-the-bells">«Carol of the Bells»</a></li>
+                    <li><a class="toc-link" href="#timeline">Хронологія</a></li>
+                    <li><a class="toc-link" href="#facts">Цікаві факти</a></li>
+                    <li><a class="toc-link" href="#sources">Джерела</a></li>
                 </ul>
-            </section>
-            <section id="sources">
-                <h2>Джерела</h2>
-                <a href="https://uk.wikipedia.org/wiki/%D0%A9%D0%B5%D0%B4%D1%80%D0%B8%D0%BA_(%D0%9B%D0%B5%D0%BE%D0%BD%D1%82%D0%BE%D0%B2%D0%B8%D1%87)">Посилання на статтю «Щедрик»</a>
-            </section>
-        </article>
-    </main>
+            </nav>
+        </aside>
+
+        <main>
+            <article>
+                <section id="intro"> 
+                    <p>«<i>Щедрик</i>» — українська народна щедрівка в обробці композитора <b>Миколи Леонтовича</b>.</p> 
+                    <p>Світ знає її як «<i>Carol of the Bells</i>» — одну з найвідоміших святкових мелодій, яка звучить у фільмах, рекламі й на концертах по всьому світу.</p>
+                </section>
+                <section id="folk-song">
+                    <h2>Народна щедрівка</h2>
+                    <p>Щедрівки співали на <u>Щедрий вечір</u>, напередодні <i>Нового року</i>.</p>
+                    <p>У «Щедрику» ластівка прилітає до господаря й обіцяє йому багатий рік: овечки покотилися, ягнички народилися.</p>
+                    <p><b>Ластівка тут невипадкова</b>: колись наші предки зустрічали Новий рік навесні, <u>коли повертаються птахи</u>.</p>
+                </section>
+                <section id="leontovych">
+                    <h2>Микола Леонтович</h2>
+                    <p><b>Микола Леонтович</b> (<i>1877–1921</i>) — композитор, хоровий диригент і вчитель музики з Поділля.</p>
+                    <p>Над обробкою «<b>Щедрика</b>» він працював багато років і створив кілька редакцій. Остаточну завершив у 1919 році.</p>
+                    <p>Головна знахідка — мотив із <u>чотирьох нот</u>, який повторюється весь час і звучить як <i>дзвіночки</i>.</p>
+                </section>
+                <section id="world-tour">
+                    <h2>Шлях до світу</h2>
+                    <p>У <b>1919 році</b> Українська республіканська капела під керівництвом <b>Олександра Кошиця</b> вирушила в гастролі <i>Європою</i>.</p>
+                    <p>Це була культурна дипломатія: показати світові, що існує український народ зі своєю культурою.</p>
+                    <p><b>5 жовтня 1922 року</b> капела виконала «<i>Щедрика</i>» в Карнеґі-холі в Нью-Йорку.</p>
+                </section>
+                <section id="carol-of-the-bells">
+                    <h2>«Carol of the Bells»</h2>
+                    <p>У <b>1936 році</b> американський композитор українського походження Пітер Вільговський написав до мелодії англійський текст про дзвони.</p>
+                    <p>Так з'явилася «<b>Carol of the Bells</b>», яку сьогодні можна почути, наприклад, у фільмі «<b>Сам удома</b>».</p>
+                    <iframe width="560" height="315" src="https://www.youtube.com/embed/WfpDMnCgEG0?si=Loip_bCepS0Xwq0T" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </section>
+                <section id="timeline">
+                    <h2>Хронологія</h2>
+                    <ol>
+                        <li>1916 — перше виконання хором Київського університету</li>
+                        <li>1919 — остаточна редакція Леонтовича; початок турне капели Кошиця</li>
+                        <li>1921 — Леонтовича вбиває агент радянських спецслужб</li>
+                        <li>1922 — тріумф у Карнеґі-холі</li>
+                        <li>1936 — англійський текст Вільговського: «Carol of the Bells»</li>
+                    </ol>
+                </section>
+                <section id="facts">
+                    <h2>Цікаві факти</h2>
+                    <ul>
+                        <li>Мелодія тримається на мотиві всього з чотирьох нот.</li>
+                        <li>Спочатку це була не різдвяна, а новорічна пісня.</li>
+                        <li>У 2022 році світ відзначав 100 років від виступу в Карнеґі-холі.</li>
+                    </ul>
+                </section>
+                <section id="sources">
+                    <h2>Джерела</h2>
+                    <a href="https://uk.wikipedia.org/wiki/%D0%A9%D0%B5%D0%B4%D1%80%D0%B8%D0%BA_(%D0%9B%D0%B5%D0%BE%D0%BD%D1%82%D0%BE%D0%B2%D0%B8%D1%87)">Посилання на статтю «Щедрик»</a>
+                </section>
+            </article>
+        </main>
+    </div>
 
     <footer>
         Даніїл Вакар проект HTML5
