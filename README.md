@@ -140,7 +140,7 @@ The commit history shows the work step by step — everything here is done by me
 
 <br>
 
-Made by [**Daniil Vakar**](https://github.com/dvstudent2020-cell) · 🦈 Shark Games
+Made by [**Daniil Vakar**](https://github.com/dvstudent2020-cell) · 🦈 Blacktip Games
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:2563eb,100:0f766e&height=120&section=footer" width="100%" alt="" />
 
