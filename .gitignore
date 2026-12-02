@@ -1,0 +1,10 @@
+﻿# Windows
+Thumbs.db
+desktop.ini
+
+# Editor settings
+.vscode/
+
+# Audio is not published
+*.mp3
+*.wav
