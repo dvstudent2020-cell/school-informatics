@@ -9,56 +9,79 @@
     <title>Щедрик — пісня, яку знає весь світ</title>
 
     <style>
-
+        html { scroll-behavior: smooth; }
+            
         body {
-    font-family: Georgia, "Times New Roman", serif;
-    max-width: 860px;
-    margin: 0 auto;
-    padding: 24px;
-    line-height: 1.6;
-    color: #1e293b;
-    background: #f8fafc;
-    }
+        font-family: Georgia, "Times New Roman", serif;
+        max-width: 860px;
+        margin: 0 auto;
+        padding: 24px;
+        line-height: 1.6;
+        color: #1e293b;
+        background: #f8fafc;
+        }
 
-    header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 24px;
-    flex-wrap: wrap; 
-    }
+        header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 24px;
+        flex-wrap: wrap; 
+        }
 
-    .music-player {
-    background: #ffffff;
-    border: 1px solid #cbd5e1;
-    border-radius: 12px;
-    padding: 12px 16px;
-    }
-    .music-player { margin: 0; }
-    .music-player figcaption { font-size: 14px; margin-bottom: 8px; }
+        .music-player, .toc {
+        background: #ffffff;
+        border: 1px solid #cbd5e1;
+        border-radius: 12px;
+        padding: 12px 16px;
+        }
+        .music-player { margin: 0; }
+        .music-player figcaption { font-size: 14px; margin-bottom: 8px; }
 
-    h1 { color: #1e3a8a; }
-    h2 {
-    color: #0f766e;
-    border-bottom: 2px solid #e2e8f0;
-    padding-bottom: 4px;
-    margin-top: 40px;
-    }
+        .toc-list {
+            list-style: none;
+            padding-left: 0;
+        }
+        .toc-link {
+            display: block;
+            padding: 0px;
+            border-radius: 8px;
+            color: #64748b;
+            text-decoration: none;
+            font-size: 14px;
+        }
+        .toc-link:hover {
+            background: #e2e8f0;
+        }
+        .toc-link.active {
+            color: cyan;
+            font-weight: 500;
+        }
+        .toc-link.active::before {
+            content: "→ "
+        }
+        h1 { color: #1e3a8a; }
+        h2 {
+        color: #0f766e;
+        border-bottom: 2px solid #e2e8f0;
+        padding-bottom: 4px;
+        margin-top: 40px;
+        }
 
-    iframe {
-    width: 100%;
-    height: auto;
-    aspect-ratio: 16 / 9;
-    border-radius: 12px;
-    }
+        iframe {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 16 / 9;
+        border-radius: 12px;
+        }
 
-    footer {
-    text-align: center;
-    color: #64748b;
-    border-top: 1px solid #e2e8f0;
-    margin-top: 48px;
-    padding-top: 16px;
-    }
+        footer {
+        text-align: center;
+        color: #64748b;
+        border-top: 1px solid #e2e8f0;
+        margin-top: 48px;
+        padding-top: 16px;
+        }
 
     </style>
 </head>
