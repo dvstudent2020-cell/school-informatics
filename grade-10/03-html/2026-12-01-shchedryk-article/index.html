@@ -51,7 +51,7 @@
             background: #e2e8f0;
         }
         .toc-link.active {
-            color: cyan;
+            color: #1e3a8a;
             font-weight: 500;
         }
         .toc-link.active::before {
@@ -201,6 +201,36 @@
         <p>Код сторінки — на <a target="_blank" rel="noopener noreferrer" href="https://github.com/dvstudent2020-cell/school-informatics">GitHub</a></p>
         <p><a href="#">↑ Нагору</a></p>
     </footer>
+
+    <script>
+        const sections = document.querySelectorAll("section")
+        const tocLinks = document.querySelectorAll(".toc-link")
+
+        function setActiveLink(sectionId){
+            for (const link of tocLinks){
+                link.classList.remove("active");
+                if (link.getAttribute("href") === "#" + sectionId){
+                    link.classList.add("active");
+                }
+
+            }
+
+        }
+
+        const sectionObserver = new IntersectionObserver((entries) => {
+            for (const entry of entries) {
+                if (entry.isIntersecting) {
+                    setActiveLink(entry.target.id)  
+                }
+            }
+        }, { rootMargin: "-40% 0px -55% 0px"});
+        
+        for (const section of sections){
+            sectionObserver.observe(section)
+        }
+
+
+    </script>
 
 </body>
 </html>
