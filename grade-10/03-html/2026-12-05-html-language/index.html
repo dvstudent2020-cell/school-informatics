@@ -1,0 +1,113 @@
+<!DOCTYPE html> 
+<html lang = "uk">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Мова HTML</title>
+
+    <style>   
+        html {scroll-behavior: smooth; }
+
+        body {
+        font-family: Georgia, "Times New Roman", serif;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 24px;
+        line-height: 1.6;
+        color: #000000;
+        background: #bde5ff;
+        }
+
+        header {
+            text-align: center;
+        }
+
+        main {
+            text-align: center;
+        }
+
+        article a, footer a {
+            padding: 0px;
+            border-radius: 8px;
+            color: #0f766e;
+            text-underline-offset: 3px;
+        }
+        article a:hover, footer a:hover {
+            background: #e2e8f0;
+            text-decoration: none;
+        }
+
+        h1 { color: #1e3a8a; }
+        h2 {
+        color: #0f766e;
+        border-bottom: 2px solid #e2e8f0;
+        padding-bottom: 4px;
+        margin-top: 40px;
+        }
+        iframe {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 16 / 9;
+        border-radius: 12px;
+        }
+        footer {
+        text-align: center;
+        color: #333a42;
+        border-top: 1px solid #ffffff;
+        margin-top: 48px;
+        padding-top: 16px;
+        }
+
+
+    </style>
+
+</head>
+<body>
+    <header><h1>Мова HTML</h1></header>
+
+    <main>
+        <article>
+            <section id="history">
+                <h2>Історія мови</h2>
+                <figure class="portrait">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/9/9d/Sir_Tim_Berners-Lee.jpg?utm_source=uk.wikipedia.org&utm_campaign=index&utm_content=original" alt="Тім Бернерс-Лі" width="300">
+                    <figcaption>Тім Бернерс-Лі</figcaption>
+                </figure>
+                <p>Опис мови HTML уперше був запропонований у <b>1991 році</b> британським вченим <b>Тімом Бернерс-Лі</b> (нар. у 1955 р.).</p>
+                <p>У документі з назвою <a target="_blank" rel="noopener noreferrer" href="http://info.cern.ch/hypertext/WWW/MarkUp/Tags.html">HTML Tags</a> містився опис перших <b>20 тегів</b> для розмітки документів.</p>
+                <p>Тринадцять із тих тегів існують ще й досі у мові HTML.</p>
+
+                <p>У <b>1994 році Тім Бернерс-Лі</b> заснував <b>Консорціум Всесвітньої павутини W3C</b> (<i>англ. World Wide Web Consortium – консорціум всесвітньої павутини</i>), який очолює до сьогодні.</p>
+                <p>Консорціум займається розробкою і впровадженням стандартів для Інтернету, у тому числі затверджує специфікацію мови HTML.</p>
+                <p>У <b>2014 році</b> був рекомендований стандарт п'ятої версії мови – HTML5.</p>
+            </section>
+            <section id="concepts">
+                <h2>Основні поняття</h2>
+                <dl>
+                    <dt>Тег</dt> 
+                    <dd>це команда браузеру, яка вказує, яким чином повинен бути відображений той чи інший фрагмент коду.</dd>
+                    <dt>Контент</dt> 
+                    <dd>це текст та нетекстові об'єкти (графічні зображення, анімація, відео та ін.), що відображаються на веб-сторінці та призначені для перегляду відвідувачами веб-сторінки.</dd>
+                </dl>
+
+            </section>
+        </article>
+    </main>
+
+    <footer>
+        <p>© <span id="current-year"></span> Даніїл Вакар</p>
+        <p>Інформатика, 10 клас · Практична робота «Створення вебсторінки мовою HTML5»</p>
+        <p>Код сторінки — на <a target="_blank" rel="noopener noreferrer" href="https://github.com/dvstudent2020-cell/school-informatics">GitHub</a></p>
+        <p><a href="#">↑ Нагору</a></p>
+    </footer>
+
+    <script>
+        const currentYearElement = document.getElementById("current-year")
+        currentYearElement.textContent = new Date().getFullYear()
+    </script>
+
+</body>
+</html>
